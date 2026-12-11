@@ -1,0 +1,21 @@
+{
+    "crime": "Get the source app and Notification object of a status bar notification",
+    "permission": [],
+    "api": [
+        {
+            "class": "Landroid/service/notification/StatusBarNotification;",
+            "method": "getPackageName",
+            "descriptor": "()Ljava/lang/String;"
+        },
+        {
+            "class": "Landroid/service/notification/StatusBarNotification;",
+            "method": "getNotification",
+            "descriptor": "()Landroid/app/Notification;"
+        }
+    ],
+    "score": 1.88,
+    "label": [
+        "notification",
+        "collection"
+    ]
+}

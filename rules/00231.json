@@ -13,7 +13,7 @@
             "descriptor": "(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;"
         }
     ],
-    "score": 0.68,
+    "score": -1.5,
     "label": [
         "collection",
         "applications"
