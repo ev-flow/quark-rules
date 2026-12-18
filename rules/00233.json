@@ -13,7 +13,7 @@
             "descriptor": "(Landroid/content/Intent; I)Landroid/content/pm/ResolveInfo;"
         }
     ],
-    "score": -1.29,
+    "score": -4.02,
     "label": [
         "collection",
         "applications",

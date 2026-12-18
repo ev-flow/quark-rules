@@ -13,7 +13,7 @@
             "descriptor": "([Ljava/lang/String; I)V"
         }
     ],
-    "score": 0.58,
+    "score": 0.01,
     "label": [
         "permission"
     ]

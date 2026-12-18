@@ -15,7 +15,7 @@
             "method": "sendTextMessage"
         }
     ],
-    "score": 0.79,
+    "score": 1.4,
     "label": [
         "command",
         "sms"
