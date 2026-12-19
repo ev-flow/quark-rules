@@ -13,7 +13,7 @@
             "descriptor": "(Landroid/accessibilityservice/GestureDescription; Landroid/accessibilityservice/AccessibilityService$GestureResultCallback; Landroid/os/Handler;)Z"
         }
     ],
-    "score": 1.53,
+    "score": 2.63,
     "label": [
         "accessibility service",
         "control"

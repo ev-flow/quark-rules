@@ -1,0 +1,24 @@
+{
+    "crime": "Request the user to activate device administrator",
+    "permission": [],
+    "api": [
+        {
+            "class": "Landroid/content/Intent;",
+            "method": "<init>",
+            "descriptor": "(Ljava/lang/String;)V",
+            "match_keywords": [
+                "android.app.action.ADD_DEVICE_ADMIN"
+            ]
+        },
+        {
+            "class": "Landroid/content/Intent;",
+            "method": "putExtra",
+            "descriptor": "(Ljava/lang/String; Landroid/os/Parcelable;)Landroid/content/Intent;",
+            "match_keywords": [
+                "android.app.extra.DEVICE_ADMIN"
+            ]
+        }
+    ],
+    "score": 1.81,
+    "label": []
+}

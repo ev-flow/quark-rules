@@ -1,0 +1,24 @@
+{
+    "crime": "Read whether a contact in the contact list has a phone number",
+    "permission": [],
+    "api": [
+        {
+            "class": "Landroid/database/Cursor;",
+            "method": "getColumnIndex",
+            "descriptor": "(Ljava/lang/String;)I",
+            "match_keywords": [
+                "has_phone_number"
+            ]
+        },
+        {
+            "class": "Landroid/database/Cursor;",
+            "method": "getString",
+            "descriptor": "(I)Ljava/lang/String;"
+        }
+    ],
+    "score": 1.68,
+    "label": [
+        "contact",
+        "collection"
+    ]
+}

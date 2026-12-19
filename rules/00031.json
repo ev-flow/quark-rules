@@ -13,7 +13,7 @@
             "descriptor": "()Ljava/lang/String;"
         }
     ],
-    "score": -1.24,
+    "score": -2.25,
     "label": [
         "reflection",
         "collection"

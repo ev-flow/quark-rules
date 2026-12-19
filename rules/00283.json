@@ -1,0 +1,21 @@
+{
+    "crime": "Read the sender's address of an SMS message from PDU",
+    "permission": [],
+    "api": [
+        {
+            "class": "Landroid/telephony/SmsMessage;",
+            "method": "createFromPdu",
+            "descriptor": "([B)Landroid/telephony/SmsMessage;"
+        },
+        {
+            "class": "Landroid/telephony/SmsMessage;",
+            "method": "getOriginatingAddress",
+            "descriptor": "()Ljava/lang/String;"
+        }
+    ],
+    "score": 0.75,
+    "label": [
+        "sms",
+        "collection"
+    ]
+}

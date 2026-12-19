@@ -13,7 +13,7 @@
             "descriptor": "(Ljava/lang/String;)V"
         }
     ],
-    "score": 0.5,
+    "score": 1.58,
     "label": [
         "exec",
         "command"

@@ -13,7 +13,7 @@
             "descriptor": "(Ljava/lang/String;)Ljava/lang/reflect/Field;"
         }
     ],
-    "score": 0.81,
+    "score": 2.47,
     "label": [
         "reflection",
         "evasion"

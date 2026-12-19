@@ -13,7 +13,7 @@
             "descriptor": "()Ljava/net/InetAddress;"
         }
     ],
-    "score": -1.45,
+    "score": -2.84,
     "label": [
         "control",
         "network"
