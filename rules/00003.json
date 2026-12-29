@@ -13,7 +13,7 @@
             "descriptor": "(Ljava/lang/String; Z)Lorg/json/JSONObject;"
         }
     ],
-    "score": 2.49,
+    "score": 2.46,
     "label": [
         "camera"
     ]
